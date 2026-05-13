@@ -1,0 +1,69 @@
+# Global Street Food Explorer
+
+## Overview
+Global Street Food Explorer is a web application built using the MERN (MongoDB, Express.js, React, Node.js) stack that allows users to explore various street foods from around the world. The application provides information about different foods, their origins, and locations where they are available. It also integrates OpenStreetMap to display the locations of street food vendors.
+
+## Features
+- **Explore Street Foods**: View a collection of street foods with images, descriptions, and origins.
+- **Food Details**: See detailed information about a food item, including locations where it's available.
+- **Interactive Map**: Click on a location to view it on OpenStreetMap.
+- **Video Recipes**: Watch embedded YouTube videos for selected foods.
+
+## Tech Stack
+- **Frontend**: React
+- **Backend**: Node.js, Express.js
+- **Database**: MongoDB (with Mongoose ODM)
+- **Map Integration**: OpenStreetMap API
+
+## Prerequisites
+Before setting up the project, ensure you have the following installed:
+- [Node.js](https://nodejs.org/) (latest stable version)
+- [MongoDB](https://www.mongodb.com/) (MongoDB Compass)
+
+## Installation & Setup
+
+## Create a directory 
+  Create a directory named Street_Food_Tracker
+  Open it in VScode
+
+### 2. Install Dependencies
+#### Create Backend (makdir backend)
+cd backend
+npm install
+
+
+#### Create stree-food-explorer (open a new terminal and type npx-create-react-app)
+cd street-food-explorer
+npm install
+npm install axios
+
+
+### 3. Environment Variables
+Create a `.env` file in the `backend` directory and add the following (replace values accordingly):
+```
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+```
+
+### 4. Run the Application
+#### Start Backend
+
+cd backend
+npm run dev  # Uses nodemon for auto-reloading
+
+
+#### Start Frontend
+
+cd street-food-explorer
+npm start
+
+
+### 5. Open the App
+Visit `http://localhost:3000` in your browser to explore street foods.
+
+## Future Enhancements
+- User authentication & favorite foods feature
+- User-contributed food locations
+- Reviews & ratings system
+
+
